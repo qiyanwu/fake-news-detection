@@ -1,0 +1,32 @@
+{
+  "raw_rows": {
+    "Fake.csv": 7787,
+    "True.csv": 21417
+  },
+  "dropped_empty_title_and_text": {
+    "Fake.csv": 3731,
+    "True.csv": 0
+  },
+  "empty_text_rows": {
+    "Fake.csv": 0,
+    "True.csv": 1
+  },
+  "n_after_load": 25473,
+  "dropped_empty_text": 1,
+  "dropped_dupes_within_label": 221,
+  "conflict_keys": 0,
+  "dropped_conflicting_label_rows": 0,
+  "dropped_text_clean_cross_label_rows": 0,
+  "dropped_text_clean_dupes": 269,
+  "n_final": 24982,
+  "final_class_counts": {
+    "Real": 20926,
+    "Fake": 4056
+  },
+  "final_fake_fraction": 0.1623568969658154,
+  "n_used": 24982,
+  "used_class_counts": {
+    "Real": 20926,
+    "Fake": 4056
+  }
+}

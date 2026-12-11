@@ -1,0 +1,63 @@
+== Top features -> FAKE (positive weight) ==
+word__just	1.1019
+word__president obama	0.9799
+word__gop	0.9737
+word__trump	0.8852
+word__even	0.8756
+word__this	0.8385
+word__watch	0.8270
+word__is	0.7558
+word__rep	0.7460
+word__getty	0.7087
+word__that	0.7072
+word__via	0.6912
+char__ t 	0.6785
+word__us	0.6718
+word__reports	0.6527
+word__his	0.6503
+word__fact	0.6493
+word__photo by	0.6433
+word__that the	0.6335
+word__trump is	0.6304
+word__now	0.6209
+char__just 	0.6103
+word__all	0.5739
+word__sen	0.5700
+word__you	0.5697
+word__getty images	0.5648
+char__gop	0.5609
+char__sn 	0.5588
+char__ gop	0.5579
+word__out	0.5397
+
+== Top features -> REAL (negative weight) ==
+word__said	-1.5896
+word__president donald	-1.3057
+word__said on	-1.0115
+char__u.s. 	-0.9466
+char__.s. 	-0.9461
+char__ u.	-0.9358
+char__u.s	-0.9327
+char__u.s.	-0.9318
+char__ u.s	-0.9312
+char__ u.s.	-0.9302
+char__.s.	-0.9274
+char__said 	-0.8961
+char__said	-0.8935
+char__ said	-0.8932
+char__sai	-0.8928
+char__ sai	-0.8927
+word__said in	-0.8212
+char__aid 	-0.8077
+char__aid	-0.7993
+word__he said	-0.7188
+word__said the	-0.7100
+word__republican	-0.6727
+word__trump said	-0.6492
+word__said he	-0.6328
+char__said.	-0.6323
+char__id 	-0.6287
+char__aid. 	-0.6184
+char__aid.	-0.6183
+char__id. 	-0.5874
+char__id.	-0.5873

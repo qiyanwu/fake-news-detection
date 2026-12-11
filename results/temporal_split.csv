@@ -1,0 +1,3 @@
+representation,classifier,train_real,train_fake,test_real,test_fake,accuracy,macro_f1,balanced_accuracy,n_errors,cutoff
+tfidf_word_char,linsvc,8301,3097,12625,959,0.9967608951707891,0.9878225040978352,0.994403245955461,44,2017-07-01
+tfidf_word_12,logreg,8301,3097,12625,959,0.9932273262661955,0.975011163443125,0.9905751659628945,92,2017-07-01
